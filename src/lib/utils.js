@@ -50,5 +50,5 @@ export function getDaysRemaining(startDate) {
     return "Ended";
   }
 
-  return formatDistanceToNow(eventDate, { addSuffix: true });
+  return formatDistanceToNow (eventDate, { addSuffix: true });
 }
